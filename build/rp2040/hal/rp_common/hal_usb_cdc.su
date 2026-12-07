@@ -1,0 +1,9 @@
+hal/rp_common/hal_usb_cdc.c:162:13:ep0_send_next_chunk	16	static
+hal/rp_common/hal_usb_cdc.c:187:17:build_string_desc	12	static
+hal/rp_common/hal_usb_cdc.c:331:13:usb_try_kick_tx.part.0	12	static
+hal/rp_common/hal_usb_cdc.c:352:6:hal_usb_cdc_init	8	static
+hal/rp_common/hal_usb_cdc.c:376:6:hal_usb_cdc_set_banner	8	static
+hal/rp_common/hal_usb_cdc.c:390:8:hal_usb_cdc_tx_free	0	static
+hal/rp_common/hal_usb_cdc.c:395:5:hal_usb_cdc_connected	0	static
+hal/rp_common/hal_usb_cdc.c:400:14:hal_usb_cdc_write	16	static
+hal/rp_common/hal_usb_cdc.c:419:6:hal_usb_cdc_poll	48	static

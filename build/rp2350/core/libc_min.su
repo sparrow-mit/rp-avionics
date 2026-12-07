@@ -1,0 +1,4 @@
+core/libc_min.c:6:7:memcpy	0	static
+core/libc_min.c:16:7:memset	0	static
+core/libc_min.c:25:7:memmove	0	static
+core/libc_min.c:41:5:memcmp	0	static

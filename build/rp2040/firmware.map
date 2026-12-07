@@ -1,0 +1,653 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+                              build/rp2040/core/telemetry.o (__aeabi_uidiv)
+/usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+                              /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+/usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_aeabi_ldivmod.o)
+                              build/rp2040/core/app.o (__aeabi_ldivmod)
+/usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_muldi3.o)
+                              build/rp2040/core/app.o (__aeabi_lmul)
+/usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(bpabi.o)
+                              /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_aeabi_ldivmod.o) (__gnu_ldivmod_helper)
+/usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)
+                              /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(bpabi.o) (__divdi3)
+/usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzdi2.o)
+                              /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o) (__clzdi2)
+/usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+                              /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzdi2.o) (__clzsi2)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .text          0x00000000        0x0 build/rp2040/core/app.o
+ .data          0x00000000        0x0 build/rp2040/core/app.o
+ .bss           0x00000000        0x0 build/rp2040/core/app.o
+ .text.avionics_bmp_online
+                0x00000000        0xc build/rp2040/core/app.o
+ .text.avionics_adxl_online
+                0x00000000        0xc build/rp2040/core/app.o
+ .text.avionics_p0_locked
+                0x00000000        0xc build/rp2040/core/app.o
+ .text.avionics_telem_frames
+                0x00000000        0xc build/rp2040/core/app.o
+ .text.avionics_telem_dropped
+                0x00000000        0xc build/rp2040/core/app.o
+ .text.avionics_ring
+                0x00000000        0x8 build/rp2040/core/app.o
+ .text.avionics_get_accel_200hz
+                0x00000000       0x24 build/rp2040/core/app.o
+ .comment       0x00000000       0x33 build/rp2040/core/app.o
+ .text          0x00000000        0x0 build/rp2040/core/telemetry.o
+ .data          0x00000000        0x0 build/rp2040/core/telemetry.o
+ .bss           0x00000000        0x0 build/rp2040/core/telemetry.o
+ .comment       0x00000000       0x33 build/rp2040/core/telemetry.o
+ .text          0x00000000        0x0 build/rp2040/drivers/bmp280.o
+ .data          0x00000000        0x0 build/rp2040/drivers/bmp280.o
+ .bss           0x00000000        0x0 build/rp2040/drivers/bmp280.o
+ .text.bmp280_compensate_temp_c100
+                0x00000000       0x30 build/rp2040/drivers/bmp280.o
+ .comment       0x00000000       0x33 build/rp2040/drivers/bmp280.o
+ .text          0x00000000        0x0 build/rp2040/drivers/adxl345.o
+ .data          0x00000000        0x0 build/rp2040/drivers/adxl345.o
+ .bss           0x00000000        0x0 build/rp2040/drivers/adxl345.o
+ .text.adxl345_raw_to_mg
+                0x00000000       0x10 build/rp2040/drivers/adxl345.o
+ .comment       0x00000000       0x33 build/rp2040/drivers/adxl345.o
+ .text          0x00000000        0x0 build/rp2040/core/libc_min.o
+ .data          0x00000000        0x0 build/rp2040/core/libc_min.o
+ .bss           0x00000000        0x0 build/rp2040/core/libc_min.o
+ .text.memcpy   0x00000000       0x18 build/rp2040/core/libc_min.o
+ .text.memset   0x00000000       0x14 build/rp2040/core/libc_min.o
+ .text.memmove  0x00000000       0x24 build/rp2040/core/libc_min.o
+ .text.memcmp   0x00000000       0x24 build/rp2040/core/libc_min.o
+ .comment       0x00000000       0x33 build/rp2040/core/libc_min.o
+ .ARM.attributes
+                0x00000000       0x2c build/rp2040/core/libc_min.o
+ .text          0x00000000        0x0 build/rp2040/hal/rp_common/hal_time.o
+ .data          0x00000000        0x0 build/rp2040/hal/rp_common/hal_time.o
+ .bss           0x00000000        0x0 build/rp2040/hal/rp_common/hal_time.o
+ .comment       0x00000000       0x33 build/rp2040/hal/rp_common/hal_time.o
+ .text          0x00000000        0x0 build/rp2040/hal/rp_common/hal_uart.o
+ .data          0x00000000        0x0 build/rp2040/hal/rp_common/hal_uart.o
+ .bss           0x00000000        0x0 build/rp2040/hal/rp_common/hal_uart.o
+ .text.hal_uart_tx_free
+                0x00000000       0x1c build/rp2040/hal/rp_common/hal_uart.o
+ .comment       0x00000000       0x33 build/rp2040/hal/rp_common/hal_uart.o
+ .text          0x00000000        0x0 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .data          0x00000000        0x0 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .bss           0x00000000        0x0 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .text.hal_usb_cdc_tx_free
+                0x00000000       0x1c build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .comment       0x00000000       0x33 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .text          0x00000000        0x0 build/rp2040/hal/rp_common/hal_spi.o
+ .data          0x00000000        0x0 build/rp2040/hal/rp_common/hal_spi.o
+ .bss           0x00000000        0x0 build/rp2040/hal/rp_common/hal_spi.o
+ .text.hal_led_set
+                0x00000000       0x18 build/rp2040/hal/rp_common/hal_spi.o
+ .comment       0x00000000       0x33 build/rp2040/hal/rp_common/hal_spi.o
+ .text          0x00000000        0x0 build/rp2040/arch/rp2040/clocks.o
+ .data          0x00000000        0x0 build/rp2040/arch/rp2040/clocks.o
+ .bss           0x00000000        0x0 build/rp2040/arch/rp2040/clocks.o
+ .comment       0x00000000       0x33 build/rp2040/arch/rp2040/clocks.o
+ .text          0x00000000        0x0 build/rp2040/arch/common/main.o
+ .data          0x00000000        0x0 build/rp2040/arch/common/main.o
+ .bss           0x00000000        0x0 build/rp2040/arch/common/main.o
+ .comment       0x00000000       0x33 build/rp2040/arch/common/main.o
+ .text          0x00000000        0x0 build/rp2040/arch/rp2040/boot2.o
+ .data          0x00000000        0x0 build/rp2040/arch/rp2040/boot2.o
+ .bss           0x00000000        0x0 build/rp2040/arch/rp2040/boot2.o
+ .text          0x00000000        0x0 build/rp2040/arch/rp2040/startup.o
+ .data          0x00000000        0x0 build/rp2040/arch/rp2040/startup.o
+ .bss           0x00000000        0x0 build/rp2040/arch/rp2040/startup.o
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_aeabi_ldivmod.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_aeabi_ldivmod.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_muldi3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_muldi3.o)
+ .comment       0x00000000       0x33 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_muldi3.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(bpabi.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(bpabi.o)
+ .comment       0x00000000       0x33 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(bpabi.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)
+ .ARM.extab     0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)
+ .ARM.exidx     0x00000000        0x8 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)
+ .comment       0x00000000       0x33 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzdi2.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzdi2.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x10000000         0x00200000         xr
+RAM              0x20000000         0x00042000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD build/rp2040/core/app.o
+LOAD build/rp2040/core/telemetry.o
+LOAD build/rp2040/drivers/bmp280.o
+LOAD build/rp2040/drivers/adxl345.o
+LOAD build/rp2040/core/libc_min.o
+LOAD build/rp2040/hal/rp_common/hal_time.o
+LOAD build/rp2040/hal/rp_common/hal_uart.o
+LOAD build/rp2040/hal/rp_common/hal_usb_cdc.o
+LOAD build/rp2040/hal/rp_common/hal_spi.o
+LOAD build/rp2040/arch/rp2040/clocks.o
+LOAD build/rp2040/arch/common/main.o
+LOAD build/rp2040/arch/rp2040/boot2.o
+LOAD build/rp2040/arch/rp2040/startup.o
+LOAD /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a
+
+.boot2          0x10000000      0x100
+ *(.boot2)
+ .boot2         0x10000000      0x100 build/rp2040/arch/rp2040/boot2.o
+                0x10000000                __boot2_entry
+                0x00000001                        ASSERT ((SIZEOF (.boot2) == 0x100), boot2 must be exactly 256 bytes)
+
+.vectors        0x10000100       0x40
+ *(.vectors)
+ .vectors       0x10000100       0x40 build/rp2040/arch/rp2040/startup.o
+                0x10000100                __vectors_start__
+
+.text           0x10000140     0x262c
+ *(.text .text.*)
+ .text.append_sensor_line.constprop.0
+                0x10000140       0xa4 build/rp2040/core/app.o
+ .text.update_banner.constprop.0
+                0x100001e4       0xc8 build/rp2040/core/app.o
+ .text.avionics_init
+                0x100002ac       0x88 build/rp2040/core/app.o
+                0x100002ac                avionics_init
+ .text.avionics_step_io
+                0x10000334        0x8 build/rp2040/core/app.o
+                0x10000334                avionics_step_io
+ .text.avionics_note_overrun
+                0x1000033c        0xc build/rp2040/core/app.o
+                0x1000033c                avionics_note_overrun
+ .text.avionics_step_imu_400hz
+                0x10000348      0x150 build/rp2040/core/app.o
+                0x10000348                avionics_step_imu_400hz
+ .text.avionics_step_baro_50hz
+                0x10000498       0xcc build/rp2040/core/app.o
+                0x10000498                avionics_step_baro_50hz
+ .text.avionics_step_telem_50hz
+                0x10000564      0x474 build/rp2040/core/app.o
+                0x10000564                avionics_step_telem_50hz
+ .text.telem_append_str
+                0x100009d8       0x24 build/rp2040/core/telemetry.o
+                0x100009d8                telem_append_str
+ .text.telem_append_u32
+                0x100009fc       0x64 build/rp2040/core/telemetry.o
+                0x100009fc                telem_append_u32
+ .text.telem_append_i32
+                0x10000a60       0x38 build/rp2040/core/telemetry.o
+                0x10000a60                telem_append_i32
+ .text.telem_append_hex8
+                0x10000a98       0x44 build/rp2040/core/telemetry.o
+                0x10000a98                telem_append_hex8
+ .text.telem_format_csv
+                0x10000adc      0x174 build/rp2040/core/telemetry.o
+                0x10000adc                telem_format_csv
+ .text.bmp280_init
+                0x10000c50      0x254 build/rp2040/drivers/bmp280.o
+                0x10000c50                bmp280_init
+ .text.bmp280_compensate_press_q24_8
+                0x10000ea4      0x168 build/rp2040/drivers/bmp280.o
+                0x10000ea4                bmp280_compensate_press_q24_8
+ .text.bmp280_read_sample
+                0x1000100c       0xec build/rp2040/drivers/bmp280.o
+                0x1000100c                bmp280_read_sample
+ .text.adxl345_init
+                0x100010f8       0xac build/rp2040/drivers/adxl345.o
+                0x100010f8                adxl345_init
+ .text.adxl345_read_sample
+                0x100011a4       0x90 build/rp2040/drivers/adxl345.o
+                0x100011a4                adxl345_read_sample
+ .text.hal_time_now_us
+                0x10001234       0x1c build/rp2040/hal/rp_common/hal_time.o
+                0x10001234                hal_time_now_us
+ .text.hal_delay_us
+                0x10001250       0x98 build/rp2040/hal/rp_common/hal_time.o
+                0x10001250                hal_delay_us
+ .text.hal_memory_barrier
+                0x100012e8        0x8 build/rp2040/hal/rp_common/hal_time.o
+                0x100012e8                hal_memory_barrier
+ .text.hal_uart_init
+                0x100012f0       0x50 build/rp2040/hal/rp_common/hal_uart.o
+                0x100012f0                hal_uart_init
+ .text.hal_uart_set_banner
+                0x10001340        0x8 build/rp2040/hal/rp_common/hal_uart.o
+                0x10001340                hal_uart_set_banner
+ .text.hal_uart_pump
+                0x10001348       0x54 build/rp2040/hal/rp_common/hal_uart.o
+                0x10001348                hal_uart_pump
+ .text.hal_uart_write
+                0x1000139c       0x78 build/rp2040/hal/rp_common/hal_uart.o
+                0x1000139c                hal_uart_write
+ .text.ep0_send_next_chunk
+                0x10001414       0x7c build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .text.build_string_desc
+                0x10001490       0x38 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .text.usb_try_kick_tx.part.0
+                0x100014c8       0x8c build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .text.hal_usb_cdc_init
+                0x10001554      0x104 build/rp2040/hal/rp_common/hal_usb_cdc.o
+                0x10001554                hal_usb_cdc_init
+ .text.hal_usb_cdc_set_banner
+                0x10001658       0x34 build/rp2040/hal/rp_common/hal_usb_cdc.o
+                0x10001658                hal_usb_cdc_set_banner
+ .text.hal_usb_cdc_connected
+                0x1000168c        0xc build/rp2040/hal/rp_common/hal_usb_cdc.o
+                0x1000168c                hal_usb_cdc_connected
+ .text.hal_usb_cdc_write
+                0x10001698       0x78 build/rp2040/hal/rp_common/hal_usb_cdc.o
+                0x10001698                hal_usb_cdc_write
+ .text.hal_usb_cdc_poll
+                0x10001710      0x5a0 build/rp2040/hal/rp_common/hal_usb_cdc.o
+                0x10001710                hal_usb_cdc_poll
+ .text.hal_target_name
+                0x10001cb0        0x8 build/rp2040/hal/rp_common/hal_spi.o
+                0x10001cb0                hal_target_name
+ .text.rp_reset_release
+                0x10001cb8       0x2c build/rp2040/hal/rp_common/hal_spi.o
+                0x10001cb8                rp_reset_release
+ .text.rp_gpio_setup
+                0x10001ce4       0x1c build/rp2040/hal/rp_common/hal_spi.o
+                0x10001ce4                rp_gpio_setup
+ .text.hal_board_init
+                0x10001d00      0x144 build/rp2040/hal/rp_common/hal_spi.o
+                0x10001d00                hal_board_init
+ .text.hal_led_toggle
+                0x10001e44       0x10 build/rp2040/hal/rp_common/hal_spi.o
+                0x10001e44                hal_led_toggle
+ .text.hal_spi_transfer
+                0x10001e54       0xf0 build/rp2040/hal/rp_common/hal_spi.o
+                0x10001e54                hal_spi_transfer
+ .text.pll_init
+                0x10001f44       0x78 build/rp2040/arch/rp2040/clocks.o
+ .text.clocks_init
+                0x10001fbc      0x13c build/rp2040/arch/rp2040/clocks.o
+                0x10001fbc                clocks_init
+ .text.startup.main
+                0x100020f8       0x80 build/rp2040/arch/common/main.o
+                0x100020f8                main
+ .text.Reset_Handler
+                0x10002178       0x44 build/rp2040/arch/rp2040/startup.o
+                0x10002178                Reset_Handler
+ .text.Default_Handler
+                0x100021bc        0x2 build/rp2040/arch/rp2040/startup.o
+ *fill*         0x100021be        0x2 
+ .text          0x100021c0      0x114 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+                0x100021c0                __udivsi3
+                0x100021c0                __aeabi_uidiv
+                0x100022cc                __aeabi_uidivmod
+ .text          0x100022d4        0x4 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+                0x100022d4                __aeabi_ldiv0
+                0x100022d4                __aeabi_idiv0
+ .text          0x100022d8       0x48 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_aeabi_ldivmod.o)
+                0x100022d8                __aeabi_ldivmod
+ .text          0x10002320       0x50 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_muldi3.o)
+                0x10002320                __aeabi_lmul
+                0x10002320                __muldi3
+ .text          0x10002370       0x30 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(bpabi.o)
+                0x10002370                __gnu_ldivmod_helper
+ .text          0x100023a0      0x1d0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)
+                0x100023a0                __divdi3
+ .text          0x10002570       0x18 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzdi2.o)
+                0x10002570                __clzdi2
+ .text          0x10002588       0x3c /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+                0x10002588                __clzsi2
+ *(.rodata .rodata.*)
+ .rodata.append_sensor_line.constprop.0.str1.4
+                0x100025c4       0xf7 build/rp2040/core/app.o
+                                 0x2b (size before relaxing)
+ .rodata.update_banner.constprop.0.str1.4
+                0x100026bb        0x0 build/rp2040/core/app.o
+                                 0x5e (size before relaxing)
+ .rodata.avionics_step_telem_50hz.str1.4
+                0x100026bb        0x0 build/rp2040/core/app.o
+                                 0x27 (size before relaxing)
+ .rodata.telem_append_i32.str1.4
+                0x100026bb        0x0 build/rp2040/core/telemetry.o
+                                  0x2 (size before relaxing)
+ .rodata.telem_format_csv.str1.4
+                0x100026bb        0x0 build/rp2040/core/telemetry.o
+                                  0x7 (size before relaxing)
+ *fill*         0x100026bb        0x1 
+ .rodata.digits.0
+                0x100026bc       0x11 build/rp2040/core/telemetry.o
+ .rodata.hal_usb_cdc_poll.str1.4
+                0x100026cd        0x0 build/rp2040/hal/rp_common/hal_usb_cdc.o
+                                 0x34 (size before relaxing)
+ *fill*         0x100026cd        0x3 
+ .rodata.hal_usb_cdc_poll
+                0x100026d0       0x30 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .rodata.s_str0_desc
+                0x10002700        0x4 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .rodata.s_cfg_desc
+                0x10002704       0x43 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ *fill*         0x10002747        0x1 
+ .rodata.s_dev_desc
+                0x10002748       0x12 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .rodata.hal_target_name.str1.4
+                0x1000275a        0x0 build/rp2040/hal/rp_common/hal_spi.o
+                                  0x7 (size before relaxing)
+ *fill*         0x1000275a        0x2 
+ .rodata.g_spi  0x1000275c       0x10 build/rp2040/hal/rp_common/hal_spi.o
+                0x1000276c                        . = ALIGN (0x4)
+
+.glue_7         0x1000276c        0x0
+ .glue_7        0x1000276c        0x0 linker stubs
+
+.glue_7t        0x1000276c        0x0
+ .glue_7t       0x1000276c        0x0 linker stubs
+
+.vfp11_veneer   0x1000276c        0x0
+ .vfp11_veneer  0x1000276c        0x0 linker stubs
+
+.v4_bx          0x1000276c        0x0
+ .v4_bx         0x1000276c        0x0 linker stubs
+
+.iplt           0x1000276c        0x0
+ .iplt          0x1000276c        0x0 build/rp2040/core/app.o
+
+.rel.dyn        0x1000276c        0x0
+ .rel.iplt      0x1000276c        0x0 build/rp2040/core/app.o
+
+.data           0x20000000        0xc load address 0x1000276c
+                0x20000000                        __data_start__ = .
+ *(.data .data.*)
+ .data.s_adxl_status
+                0x20000000        0x1 build/rp2040/core/app.o
+ .data.s_bmp_status
+                0x20000001        0x1 build/rp2040/core/app.o
+ *fill*         0x20000002        0x2 
+ .data.s_line_coding
+                0x20000004        0x7 build/rp2040/hal/rp_common/hal_usb_cdc.o
+                0x2000000c                        . = ALIGN (0x4)
+ *fill*         0x2000000b        0x1 
+                0x2000000c                        __data_end__ = .
+                0x1000276c                        __data_load__ = LOADADDR (.data)
+
+.igot.plt       0x2000000c        0x0 load address 0x10002778
+ .igot.plt      0x2000000c        0x0 build/rp2040/core/app.o
+
+.bss            0x20000010     0x266c load address 0x10002778
+                0x20000010                        __bss_start__ = .
+ *(.bss .bss.*)
+ .bss.s_diag_count
+                0x20000010        0x4 build/rp2040/core/app.o
+ .bss.s_reprobe_count
+                0x20000014        0x4 build/rp2040/core/app.o
+ .bss.s_led_count
+                0x20000018        0x4 build/rp2040/core/app.o
+ .bss.s_overrun_pending
+                0x2000001c        0x4 build/rp2040/core/app.o
+ .bss.s_drop_pending
+                0x20000020        0x4 build/rp2040/core/app.o
+ .bss.s_dropped
+                0x20000024        0x4 build/rp2040/core/app.o
+ .bss.s_frames  0x20000028        0x4 build/rp2040/core/app.o
+ .bss.s_rel_alt_cm
+                0x2000002c        0x4 build/rp2040/core/app.o
+ .bss.s_p0_locked
+                0x20000030        0x4 build/rp2040/core/app.o
+ .bss.s_p0_q24_8
+                0x20000034        0x4 build/rp2040/core/app.o
+ .bss.s_p0_n    0x20000038        0x4 build/rp2040/core/app.o
+ *fill*         0x2000003c        0x4 
+ .bss.s_p0_sum  0x20000040        0x8 build/rp2040/core/app.o
+ .bss.s_temp_c100
+                0x20000048        0x2 build/rp2040/core/app.o
+ *fill*         0x2000004a        0x2 
+ .bss.s_press_pa
+                0x2000004c        0x4 build/rp2040/core/app.o
+ .bss.s_have_pair
+                0x20000050        0x4 build/rp2040/core/app.o
+ .bss.s_pair_mg
+                0x20000054        0x6 build/rp2040/core/app.o
+ *fill*         0x2000005a        0x2 
+ .bss.s_pair_n  0x2000005c        0x4 build/rp2040/core/app.o
+ .bss.s_pair_sum
+                0x20000060        0xc build/rp2040/core/app.o
+ .bss.s_peak_az_mg
+                0x2000006c        0x2 build/rp2040/core/app.o
+ *fill*         0x2000006e        0x2 
+ .bss.s_avg_mg  0x20000070        0x6 build/rp2040/core/app.o
+ *fill*         0x20000076        0x2 
+ .bss.s_win_peak_az
+                0x20000078        0x4 build/rp2040/core/app.o
+ .bss.s_win_n   0x2000007c        0x4 build/rp2040/core/app.o
+ .bss.s_win_sum
+                0x20000080        0xc build/rp2040/core/app.o
+ .bss.s_imu_sat
+                0x2000008c        0x4 build/rp2040/core/app.o
+ .bss.s_imu_last_ok
+                0x20000090        0x4 build/rp2040/core/app.o
+ .bss.s_baro_last_ok
+                0x20000094        0x4 build/rp2040/core/app.o
+ .bss.s_adxl_online
+                0x20000098        0x4 build/rp2040/core/app.o
+ .bss.s_bmp_online
+                0x2000009c        0x4 build/rp2040/core/app.o
+ .bss.s_ring    0x200000a0     0x1a0c build/rp2040/core/app.o
+ .bss.s_snap    0x20001aac       0x20 build/rp2040/core/app.o
+ .bss.s_adxl    0x20001acc        0x1 build/rp2040/core/app.o
+ *fill*         0x20001acd        0x3 
+ .bss.s_bmp     0x20001ad0       0x28 build/rp2040/core/app.o
+ .bss.s_tail    0x20001af8        0x4 build/rp2040/hal/rp_common/hal_uart.o
+ .bss.s_head    0x20001afc        0x4 build/rp2040/hal/rp_common/hal_uart.o
+ .bss.s_ring    0x20001b00      0x200 build/rp2040/hal/rp_common/hal_uart.o
+ .bss.s_banner_len
+                0x20001d00        0x4 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .bss.s_banner  0x20001d04      0x100 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .bss.s_tail    0x20001e04        0x4 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .bss.s_head    0x20001e08        0x4 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .bss.s_ring    0x20001e0c      0x800 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .bss.s_ep2_tx_busy
+                0x2000260c        0x4 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .bss.s_ep2_out_pid
+                0x20002610        0x4 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .bss.s_ep2_in_pid
+                0x20002614        0x4 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .bss.s_ep0_scratch
+                0x20002618       0x40 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .bss.s_ep0_tx_pid
+                0x20002658        0x4 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .bss.s_ep0_tx_rem
+                0x2000265c        0x2 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ *fill*         0x2000265e        0x2 
+ .bss.s_ep0_tx_ptr
+                0x20002660        0x4 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .bss.s_ep0_state
+                0x20002664        0x1 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ *fill*         0x20002665        0x3 
+ .bss.s_set_addr_pending
+                0x20002668        0x4 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .bss.s_pending_addr
+                0x2000266c        0x1 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ *fill*         0x2000266d        0x3 
+ .bss.s_dtr     0x20002670        0x4 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .bss.s_configured
+                0x20002674        0x4 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .bss.s_usb_ready
+                0x20002678        0x4 build/rp2040/hal/rp_common/hal_usb_cdc.o
+ *(COMMON)
+                0x2000267c                        . = ALIGN (0x4)
+                0x2000267c                        __bss_end__ = .
+                0x20042000                        __stack_top = (ORIGIN (RAM) + LENGTH (RAM))
+
+/DISCARD/
+ *(.ARM.exidx*)
+ *(.ARM.extab*)
+ *(.comment)
+OUTPUT(build/rp2040/firmware.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2a
+ .ARM.attributes
+                0x00000000       0x2c build/rp2040/core/app.o
+ .ARM.attributes
+                0x0000002c       0x2c build/rp2040/core/telemetry.o
+ .ARM.attributes
+                0x00000058       0x2c build/rp2040/drivers/bmp280.o
+ .ARM.attributes
+                0x00000084       0x2c build/rp2040/drivers/adxl345.o
+ .ARM.attributes
+                0x000000b0       0x2c build/rp2040/hal/rp_common/hal_time.o
+ .ARM.attributes
+                0x000000dc       0x2c build/rp2040/hal/rp_common/hal_uart.o
+ .ARM.attributes
+                0x00000108       0x2c build/rp2040/hal/rp_common/hal_usb_cdc.o
+ .ARM.attributes
+                0x00000134       0x2c build/rp2040/hal/rp_common/hal_spi.o
+ .ARM.attributes
+                0x00000160       0x2c build/rp2040/arch/rp2040/clocks.o
+ .ARM.attributes
+                0x0000018c       0x2c build/rp2040/arch/common/main.o
+ .ARM.attributes
+                0x000001b8       0x22 build/rp2040/arch/rp2040/boot2.o
+ .ARM.attributes
+                0x000001da       0x22 build/rp2040/arch/rp2040/startup.o
+ .ARM.attributes
+                0x000001fc       0x1e /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x0000021a       0x1e /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x00000238       0x1e /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_aeabi_ldivmod.o)
+ .ARM.attributes
+                0x00000256       0x2c /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_muldi3.o)
+ .ARM.attributes
+                0x00000282       0x2c /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(bpabi.o)
+ .ARM.attributes
+                0x000002ae       0x2c /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)
+ .ARM.attributes
+                0x000002da       0x1e /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzdi2.o)
+ .ARM.attributes
+                0x000002f8       0x1e /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+
+.debug_frame    0x00000000       0xc0
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_frame   0x00000020       0x34 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_muldi3.o)
+ .debug_frame   0x00000054       0x30 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(bpabi.o)
+ .debug_frame   0x00000084       0x3c /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)
+
+.debug_line     0x00000000      0x53f
+ .debug_line    0x00000000       0x56 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_line    0x00000056       0x4a /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .debug_line    0x000000a0       0x55 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_aeabi_ldivmod.o)
+ .debug_line    0x000000f5       0xec /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_muldi3.o)
+ .debug_line    0x000001e1       0x78 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(bpabi.o)
+ .debug_line    0x00000259      0x234 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)
+ .debug_line    0x0000048d       0x54 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzdi2.o)
+ .debug_line    0x000004e1       0x5e /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+
+.debug_line_str
+                0x00000000      0x22b
+ .debug_line_str
+                0x00000000      0x22b /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+                                 0xd7 (size before relaxing)
+ .debug_line_str
+                0x0000022b        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+                                 0xd7 (size before relaxing)
+ .debug_line_str
+                0x0000022b        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_aeabi_ldivmod.o)
+                                 0xd7 (size before relaxing)
+ .debug_line_str
+                0x0000022b        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_muldi3.o)
+                                0x1c7 (size before relaxing)
+ .debug_line_str
+                0x0000022b        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(bpabi.o)
+                                0x1ae (size before relaxing)
+ .debug_line_str
+                0x0000022b        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)
+                                0x1c7 (size before relaxing)
+ .debug_line_str
+                0x0000022b        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzdi2.o)
+                                 0xd7 (size before relaxing)
+ .debug_line_str
+                0x0000022b        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+                                 0xd7 (size before relaxing)
+
+.debug_info     0x00000000      0xadd
+ .debug_info    0x00000000       0x3e /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_info    0x0000003e       0x3c /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .debug_info    0x0000007a       0x31 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_aeabi_ldivmod.o)
+ .debug_info    0x000000ab      0x414 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_muldi3.o)
+ .debug_info    0x000004bf       0xf5 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(bpabi.o)
+ .debug_info    0x000005b4      0x4d4 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)
+ .debug_info    0x00000a88       0x24 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzdi2.o)
+ .debug_info    0x00000aac       0x31 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+
+.debug_abbrev   0x00000000      0x47e
+ .debug_abbrev  0x00000000       0x28 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_abbrev  0x00000028       0x26 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .debug_abbrev  0x0000004e       0x28 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_aeabi_ldivmod.o)
+ .debug_abbrev  0x00000076      0x14a /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_muldi3.o)
+ .debug_abbrev  0x000001c0       0xce /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(bpabi.o)
+ .debug_abbrev  0x0000028e      0x1b4 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)
+ .debug_abbrev  0x00000442       0x14 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzdi2.o)
+ .debug_abbrev  0x00000456       0x28 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+
+.debug_aranges  0x00000000      0x100
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_aranges
+                0x00000020       0x20 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .debug_aranges
+                0x00000040       0x20 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_aeabi_ldivmod.o)
+ .debug_aranges
+                0x00000060       0x20 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_muldi3.o)
+ .debug_aranges
+                0x00000080       0x20 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(bpabi.o)
+ .debug_aranges
+                0x000000a0       0x20 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)
+ .debug_aranges
+                0x000000c0       0x20 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzdi2.o)
+ .debug_aranges
+                0x000000e0       0x20 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+
+.debug_str      0x00000000      0x868
+ .debug_str     0x00000000      0x868 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+                                0x100 (size before relaxing)
+ .debug_str     0x00000868        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+                                0x101 (size before relaxing)
+ .debug_str     0x00000868        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_aeabi_ldivmod.o)
+                                 0xf5 (size before relaxing)
+ .debug_str     0x00000868        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_muldi3.o)
+                                0x5dd (size before relaxing)
+ .debug_str     0x00000868        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(bpabi.o)
+                                0x11c (size before relaxing)
+ .debug_str     0x00000868        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)
+                                0x5e0 (size before relaxing)
+ .debug_str     0x00000868        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzdi2.o)
+                                 0xe5 (size before relaxing)
+ .debug_str     0x00000868        0x0 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)
+                                 0xee (size before relaxing)
+
+.debug_loclists
+                0x00000000      0x655
+ .debug_loclists
+                0x00000000      0x11c /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_muldi3.o)
+ .debug_loclists
+                0x0000011c       0x4f /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(bpabi.o)
+ .debug_loclists
+                0x0000016b      0x4ea /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)
+
+.debug_rnglists
+                0x00000000       0x41
+ .debug_rnglists
+                0x00000000       0x22 /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_muldi3.o)
+ .debug_rnglists
+                0x00000022       0x1f /usr/lib/gcc/arm-none-eabi/16/thumb/v6-m/nofp/libgcc.a(_divdi3.o)

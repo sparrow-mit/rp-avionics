@@ -1,0 +1,4 @@
+drivers/bmp280.c:57:14:bmp280_init	112	static
+drivers/bmp280.c:155:9:bmp280_compensate_temp_c100	8	static
+drivers/bmp280.c:165:10:bmp280_compensate_press_q24_8	48	static
+drivers/bmp280.c:184:14:bmp280_read_sample	96	static

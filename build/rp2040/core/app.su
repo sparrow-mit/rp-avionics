@@ -1,0 +1,15 @@
+core/app.c:59:15:append_sensor_line.constprop	24	static
+core/app.c:77:13:update_banner.constprop	288	static
+core/app.c:124:14:avionics_init	24	static
+core/app.c:150:6:avionics_step_io	8	static
+core/app.c:155:6:avionics_note_overrun	0	static
+core/app.c:160:6:avionics_step_imu_400hz	40	static
+core/app.c:210:6:avionics_step_baro_50hz	40	static
+core/app.c:242:6:avionics_step_telem_50hz	296	static
+core/app.c:319:5:avionics_bmp_online	0	static
+core/app.c:320:5:avionics_adxl_online	0	static
+core/app.c:321:5:avionics_p0_locked	0	static
+core/app.c:322:10:avionics_telem_frames	0	static
+core/app.c:323:10:avionics_telem_dropped	0	static
+core/app.c:324:15:avionics_ring	0	static
+core/app.c:326:5:avionics_get_accel_200hz	0	static

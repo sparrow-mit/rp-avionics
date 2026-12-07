@@ -1,0 +1,2 @@
+arch/rp2040/clocks.c:26:12:pll_init	12	static
+arch/rp2040/clocks.c:46:6:clocks_init	16	static

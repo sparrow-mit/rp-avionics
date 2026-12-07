@@ -1,0 +1,5 @@
+hal/rp_common/hal_uart.c:12:6:hal_uart_init	16	static
+hal/rp_common/hal_uart.c:27:6:hal_uart_set_banner	0	static
+hal/rp_common/hal_uart.c:32:8:hal_uart_tx_free	0	static
+hal/rp_common/hal_uart.c:37:6:hal_uart_pump	16	static
+hal/rp_common/hal_uart.c:52:14:hal_uart_write	24	static

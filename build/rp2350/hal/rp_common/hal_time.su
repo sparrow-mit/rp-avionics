@@ -1,0 +1,3 @@
+hal/rp_common/hal_time.c:7:10:hal_time_now_us	0	static
+hal/rp_common/hal_time.c:20:6:hal_delay_us	32	static
+hal/rp_common/hal_time.c:36:6:hal_memory_barrier	0	static

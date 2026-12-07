@@ -1,0 +1,7 @@
+hal/rp_common/hal_spi.c:31:13:hal_target_name	0	static
+hal/rp_common/hal_spi.c:36:14:rp_reset_release	0	static
+hal/rp_common/hal_spi.c:47:6:rp_gpio_setup	0	static
+hal/rp_common/hal_spi.c:72:14:hal_board_init	40	static
+hal/rp_common/hal_spi.c:94:6:hal_led_set	0	static
+hal/rp_common/hal_spi.c:99:6:hal_led_toggle	0	static
+hal/rp_common/hal_spi.c:121:14:hal_spi_transfer	20	static

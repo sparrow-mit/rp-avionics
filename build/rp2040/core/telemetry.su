@@ -1,0 +1,5 @@
+core/telemetry.c:3:8:telem_append_str	12	static
+core/telemetry.c:15:8:telem_append_u32	48	static
+core/telemetry.c:37:8:telem_append_i32	16	static
+core/telemetry.c:49:8:telem_append_hex8	24	static
+core/telemetry.c:59:8:telem_format_csv	24	static
