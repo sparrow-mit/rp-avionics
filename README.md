@@ -1,14 +1,11 @@
-# Rocket Avionics — Dual-SPI Bare-Metal Firmware
+# Rp Avionics 
 
-Bare-metal, zero-SDK, freestanding C99 + Thumb assembly rocket avionics firmware targeting **Raspberry Pi Pico W (`rp2040`)**, **Raspberry Pi Pico 2 (`rp2350`)**, and a **native Linux host simulator (`host_test`)**.
-
-Designed around **NASA/JPL Power of 10** safety principles—zero heap allocation, zero function pointers, bounded hardware polling loops, static stack analysis (`-fstack-usage`), and strict link-time HAL isolation—so the portable `core/` and `drivers/` layers migrate cleanly to **STM32 + FreeRTOS** in Phase 2 without code changes.
+Bare-metal freestanding C99 + Thumb assembly rocket avionics firmware targeting **Raspberry Pi Pico W (`rp2040`)**, **Raspberry Pi Pico 2 (`rp2350`)**.
 
 ---
 
 ## Feature Status (Phase 1 vs. Phase 2 Roadmap)
 
-| Area | Phase 1 (Implemented) | Phase 2 (Planned — see [Implementation Guide](rocket_avionics_implementation_guide.md)) |
 | :--- | :--- | :--- |
 | **Targets & Boot** | Bare-metal `rp2040` (Cortex-M0+, 256 B W25Q080 `boot2`) & `rp2350` (Cortex-M33 + hardware FPU, ROM `IMAGE_DEF`); `PLL_SYS = 125 MHz`, `PLL_USB = 48 MHz`, `clk_peri = 12 MHz`, 1 µs hardware timer | STM32 + FreeRTOS port (`hal/stm32`, `arch/freertos`) using the same `core/` & `drivers/` |
 | **Sensors** | Dedicated dual-SPI (Mode 3, 2 MHz): **BMP280 / BME280** barometer on `SPI0` (with Goertek `SPL06-001` clone detection) + **ADXL345 / GY-291** (`±16 g` full-res, 400 Hz) accelerometer on `SPI1` | — |
