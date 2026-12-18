@@ -1,0 +1,3 @@
+drivers/lis3dh.c:37:9:lis3dh_raw16_to_mg	0	static
+drivers/lis3dh.c:43:14:lis3dh_init	32	static
+drivers/lis3dh.c:86:14:lis3dh_read_sample	40	static

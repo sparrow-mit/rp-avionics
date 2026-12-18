@@ -73,3 +73,18 @@ hal_status_t hal_uart_write(const uint8_t *data, size_t len)
     }
     return uart_st;
 }
+
+int hal_uart_read_byte(uint8_t *out)
+{
+    if (out == NULL) {
+        return 0;
+    }
+    if (hal_usb_cdc_read_byte(out) != 0) {
+        return 1;
+    }
+    if ((REG32(UART0_BASE + 0x18u) & (1u << 4)) == 0u) {   /* RXFE clear */
+        *out = (uint8_t)(REG32(UART0_BASE + 0x00u) & 0xFFu);
+        return 1;
+    }
+    return 0;
+}

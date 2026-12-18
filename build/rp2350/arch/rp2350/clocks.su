@@ -1,2 +1,3 @@
-arch/rp2350/clocks.c:26:12:pll_init	12	static
-arch/rp2350/clocks.c:46:6:clocks_init	24	static
+arch/rp2350/clocks.c:80:12:pll_init	12	static
+arch/rp2350/clocks.c:64:6:rp_blink_code_forever	12	static
+arch/rp2350/clocks.c:103:6:clocks_init	32	static

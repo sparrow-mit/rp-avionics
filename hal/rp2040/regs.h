@@ -19,12 +19,14 @@
 #define UART0_BASE        0x40034000u
 #define SPI0_BASE         0x4003C000u
 #define SPI1_BASE         0x40040000u
+#define I2C0_BASE         0x40044000u
 #define TIMER_BASE        0x40054000u
 #define WATCHDOG_BASE     0x40058000u
 #define USBCTRL_DPRAM_BASE 0x50100000u
 #define USBCTRL_REGS_BASE  0x50110000u
 #define SIO_BASE          0xD0000000u
 
+#define RESET_I2C0        (1u << 3)
 #define RESET_IO_BANK0    (1u << 5)
 #define RESET_PADS_BANK0  (1u << 8)
 #define RESET_PLL_SYS     (1u << 12)
@@ -45,6 +47,7 @@
 #define PAD_DRIVE_4MA     (1u << 4)
 #define PAD_IE_BIT        (1u << 6)
 
+#define SIO_GPIO_IN       0x004u
 #define SIO_GPIO_OUT_SET  0x014u
 #define SIO_GPIO_OUT_CLR  0x018u
 #define SIO_GPIO_OUT_XOR  0x01Cu

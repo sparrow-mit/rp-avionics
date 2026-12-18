@@ -1,0 +1,14 @@
+core/flash_log.c:66:10:flash_log_crc16	0	static
+core/flash_log.c:171:6:flash_log_init	40	static
+core/flash_log.c:188:6:flash_log_append	16	static
+core/flash_log.c:226:6:flash_log_step	16	static
+core/flash_log.c:277:6:flash_log_cmd_info	8	static
+core/flash_log.c:301:6:flash_log_cmd_dump	8	static
+core/flash_log.c:319:5:flash_log_dump_step	120	static
+core/flash_log.c:368:6:flash_log_cmd_erase	8	static
+core/flash_log.c:394:10:flash_log_online	0	static
+core/flash_log.c:395:10:flash_log_full	0	static
+core/flash_log.c:396:10:flash_log_busy_cmd	0	static
+core/flash_log.c:397:10:flash_log_next_page	0	static
+core/flash_log.c:398:10:flash_log_total_pages	0	static
+core/flash_log.c:399:10:flash_log_dropped_pages	0	static

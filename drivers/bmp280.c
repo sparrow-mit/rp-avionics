@@ -21,24 +21,11 @@
 
 static hal_status_t read_regs(uint8_t reg, uint8_t *buf, size_t n)
 {
-    uint8_t tx[HAL_SPI_MAX_XFER];
-    uint8_t rx[HAL_SPI_MAX_XFER];
-    if (n == 0u || n + 1u > HAL_SPI_MAX_XFER) {
+    if (buf == NULL || n == 0u || n > CAL_LEN) {
         return HAL_ERR_PARAM;
     }
-    for (uint32_t i = 0u; i < HAL_SPI_MAX_XFER; i++) {
-        tx[i] = 0u;
-        rx[i] = 0u;
-    }
-    tx[0] = (uint8_t)(reg | 0x80u);
-    hal_status_t st = hal_spi_transfer(HAL_SPI_BARO, tx, rx, n + 1u);
-    if (st != HAL_OK) {
-        return st;
-    }
-    for (size_t i = 0u; i < n; i++) {
-        buf[i] = rx[i + 1u];
-    }
-    return HAL_OK;
+    uint8_t cmd = (uint8_t)(reg | 0x80u);
+    return hal_spi_transfer_sg(HAL_SPI_BARO, &cmd, 1u, NULL, buf, n);
 }
 
 static hal_status_t write_reg(uint8_t reg, uint8_t val)

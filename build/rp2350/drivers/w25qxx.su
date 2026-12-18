@@ -1,0 +1,5 @@
+drivers/w25qxx.c:27:14:w25q_init	40	static
+drivers/w25qxx.c:64:14:w25q_is_busy	24	static
+drivers/w25qxx.c:79:14:w25q_read	24	static
+drivers/w25qxx.c:92:14:w25q_page_program_start	32	static
+drivers/w25qxx.c:126:14:w25q_sector_erase_start	24	static

@@ -1,0 +1,4 @@
+drivers/mpu6500.c:43:9:mpu6500_raw_to_mg	0	static
+drivers/mpu6500.c:50:9:mpu6500_raw_to_dps10	0	static
+drivers/mpu6500.c:57:14:mpu6500_init	32	static
+drivers/mpu6500.c:128:14:mpu6500_read_sample	72	static

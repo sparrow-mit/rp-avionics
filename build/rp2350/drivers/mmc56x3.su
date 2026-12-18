@@ -1,0 +1,3 @@
+drivers/mmc56x3.c:18:9:mmc56x3_raw20_to_mgauss	0	static
+drivers/mmc56x3.c:28:14:mmc56x3_init	24	static
+drivers/mmc56x3.c:71:14:mmc56x3_read_sample	24	static

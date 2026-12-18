@@ -1,0 +1,9 @@
+hal/rp_common/hal_i2c.c:136:21:i2c_begin	0	static
+hal/rp_common/hal_i2c.c:194:21:i2c_wait_idle	0	static
+hal/rp_common/hal_i2c.c:164:21:i2c_push_cmd	0	static
+hal/rp_common/hal_i2c.c:179:21:i2c_pop_byte	0	static
+hal/rp_common/hal_i2c.c:98:6:hal_i2c_init	8	static
+hal/rp_common/hal_i2c.c:209:14:hal_i2c_write	16	static
+hal/rp_common/hal_i2c.c:231:14:hal_i2c_read	16	static
+hal/rp_common/hal_i2c.c:257:14:hal_i2c_write_reg	16	static
+hal/rp_common/hal_i2c.c:265:14:hal_i2c_read_regs	16	static

@@ -48,7 +48,9 @@
 
 #define USB_RING_SIZE          2048u
 #define USB_RING_MASK          (USB_RING_SIZE - 1u)
-#define USB_BANNER_MAX         256u
+#define USB_RX_RING_SIZE       64u
+#define USB_RX_RING_MASK       (USB_RX_RING_SIZE - 1u)
+#define USB_BANNER_MAX         512u
 #define USB_BULK_CHUNK_MAX     63u    /* < 64 B so Linux cdc_acm flushes immediately */
 
 typedef enum {
@@ -116,6 +118,10 @@ static int         s_ep2_tx_busy;
 static uint8_t     s_ring[USB_RING_SIZE];
 static uint32_t    s_head;
 static uint32_t    s_tail;
+
+static uint8_t     s_rx_ring[USB_RX_RING_SIZE];
+static uint32_t    s_rx_head;
+static uint32_t    s_rx_tail;
 
 static uint8_t     s_banner[USB_BANNER_MAX];
 static size_t      s_banner_len;
@@ -222,6 +228,8 @@ static void usb_reset_state(void)
     s_ep2_in_pid       = 0u;
     s_ep2_out_pid      = 0u;
     s_ep2_tx_busy      = 0;
+    s_rx_head          = 0u;
+    s_rx_tail          = 0u;
 }
 
 static void usb_enqueue_banner(void)
@@ -353,6 +361,9 @@ void hal_usb_cdc_init(void)
 {
     REG32(REG_ALIAS_SET(RESETS_BASE)) = RESET_USBCTRL;
     if (rp_reset_release(RESET_USBCTRL) != HAL_OK) {
+#ifdef BOARD_LED_PIN
+        rp_blink_code_forever(BOOT_FAIL_USB_RESET);
+#endif
         return;
     }
     for (uint32_t off = 0u; off < 4096u; off += 4u) {
@@ -360,15 +371,25 @@ void hal_usb_cdc_init(void)
     }
     usb_reset_state();
 
+    /* RP2350 USB PHY starts isolated (MAIN_CTRL.PHY_ISO = bit 2 = 1); clear isolation
+     * BEFORE routing MUXING/PWR to the internal PHY (no-op on RP2040 where bit 2 is 0). */
+    REG32(REG_ALIAS_CLR(USB_MAIN_CTRL)) = (1u << 2);
+    for (uint32_t i = 0u; i < 4096u; i++) {
+        __asm__ __volatile__("nop");
+    }
     REG32(USB_MUXING)    = 0x01u | 0x08u;         /* TO_PHY | SOFTCON */
     REG32(USB_PWR)       = 0x04u | 0x08u;         /* VBUS_DETECT | OVERRIDE_EN */
-    REG32(USB_MAIN_CTRL) = 0x01u;                 /* CONTROLLER_EN (device mode) */
+    REG32(USB_MAIN_CTRL) = 0x01u;                 /* CONTROLLER_EN (device mode, PHY_ISO=0) */
     REG32(USB_SIE_CTRL)  = SIE_CTRL_EP0_INT_1BUF;
 
     REG32(DPRAM_EP1_IN_CTRL)  = EP_CTRL_ENABLE | EP_CTRL_INT_PER_BUF | EP_TYPE_INTERRUPT | DPRAM_EP1_IN_OFF;
     REG32(DPRAM_EP2_IN_CTRL)  = EP_CTRL_ENABLE | EP_CTRL_INT_PER_BUF | EP_TYPE_BULK      | DPRAM_EP2_IN_OFF;
     REG32(DPRAM_EP2_OUT_CTRL) = EP_CTRL_ENABLE | EP_CTRL_INT_PER_BUF | EP_TYPE_BULK      | DPRAM_EP2_OUT_OFF;
 
+    /* Hold D+ pull-up low ~2 ms so PHY bias settles and host sees a clean reconnect. */
+    for (uint32_t i = 0u; i < 125000u; i++) {
+        __asm__ __volatile__("nop");
+    }
     REG32(REG_ALIAS_SET(USB_SIE_CTRL)) = SIE_CTRL_PULLUP_EN;
     s_usb_ready = 1;
 }
@@ -395,6 +416,16 @@ size_t hal_usb_cdc_tx_free(void)
 int hal_usb_cdc_connected(void)
 {
     return s_configured;
+}
+
+int hal_usb_cdc_read_byte(uint8_t *out)
+{
+    if (out == NULL || s_rx_head == s_rx_tail) {
+        return 0;
+    }
+    *out = s_rx_ring[s_rx_tail & USB_RX_RING_MASK];
+    s_rx_tail++;
+    return 1;
 }
 
 hal_status_t hal_usb_cdc_write(const uint8_t *data, size_t len)
@@ -460,8 +491,19 @@ void hal_usb_cdc_poll(void)
         REG32(REG_ALIAS_CLR(USB_BUFF_STATUS)) = (1u << 4);
         s_ep2_tx_busy = 0;
     }
-    if ((buf & (1u << 5)) != 0u) {                /* EP2 OUT complete (discard host RX) */
+    if ((buf & (1u << 5)) != 0u) {                /* EP2 OUT complete (host command RX) */
         REG32(REG_ALIAS_CLR(USB_BUFF_STATUS)) = (1u << 5);
+        uint32_t rx_len = REG32(DPRAM_EP2_OUT_BUF) & 0x3FFu;
+        if (rx_len > 64u) {
+            rx_len = 64u;
+        }
+        const volatile uint8_t *src = (const volatile uint8_t *)(uintptr_t)(USBCTRL_DPRAM_BASE + DPRAM_EP2_OUT_OFF);
+        for (uint32_t i = 0u; i < rx_len; i++) {
+            if ((s_rx_head - s_rx_tail) < USB_RX_RING_SIZE) {
+                s_rx_ring[s_rx_head & USB_RX_RING_MASK] = src[i];
+                s_rx_head++;
+            }
+        }
         s_ep2_out_pid ^= BUF_CTRL_DATA1_PID;
         ep2_arm_out();
     }

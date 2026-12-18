@@ -3,9 +3,11 @@
 #include "hal/hal.h"
 
 #define ADXL345_FLAG_SATURATED 0x01u
+#define ADXL345_I2C_ADDR       0x53u
 
 typedef struct {
     uint8_t dev_id;
+    uint8_t on_i2c;   /* 0 = SPI0 (GP8), 1 = I2C0 (0x53) fallback */
 } adxl345_dev_t;
 
 typedef struct {

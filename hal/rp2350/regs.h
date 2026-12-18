@@ -4,6 +4,7 @@
 #include <stdint.h>
 
 #define TARGET_NAME "rp2350"
+#define BOARD_LED_PIN 25u   /* Pico 2 onboard LED (mirrors the GP15 status LED) */
 
 #define REG32(addr)       (*(volatile uint32_t *)(uintptr_t)(addr))
 #define REG_ALIAS_XOR(a)  ((a) + 0x1000u)
@@ -20,6 +21,7 @@
 #define UART0_BASE        0x40070000u
 #define SPI0_BASE         0x40080000u
 #define SPI1_BASE         0x40088000u
+#define I2C0_BASE         0x40090000u
 #define TIMER_BASE        0x400B0000u   /* TIMER0 */
 #define WATCHDOG_BASE     0x400D8000u
 #define TICKS_BASE        0x40108000u
@@ -27,6 +29,7 @@
 #define USBCTRL_REGS_BASE  0x50110000u
 #define SIO_BASE          0xD0000000u
 
+#define RESET_I2C0        (1u << 4)
 #define RESET_IO_BANK0    (1u << 6)
 #define RESET_PADS_BANK0  (1u << 9)
 #define RESET_PLL_SYS     (1u << 14)
@@ -48,6 +51,7 @@
 #define PAD_DRIVE_4MA     (1u << 4)
 #define PAD_IE_BIT        (1u << 6)
 
+#define SIO_GPIO_IN       0x004u
 #define SIO_GPIO_OUT_SET  0x018u
 #define SIO_GPIO_OUT_CLR  0x020u
 #define SIO_GPIO_OUT_XOR  0x028u
